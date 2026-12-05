@@ -69,6 +69,7 @@ def run() -> int:
         print("error: copied file does not match the source", file=sys.stderr)
         return 1
 
+    print("sha256: %s" % sha256_of(target))
     print("wrote %s (%d bytes) to %s" % (IMAGE_NAME, target.stat().st_size, target))
     return 0
 
